@@ -1,0 +1,248 @@
+{
+  "deal": {
+    "klopfen_after_packet": 1,
+    "pattern": [
+      4,
+      4
+    ]
+  },
+  "deck": {
+    "points": {
+      "10": 10,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "A": 11,
+      "K": 4,
+      "O": 3,
+      "U": 2
+    },
+    "ranks": [
+      "A",
+      "10",
+      "K",
+      "O",
+      "U",
+      "9",
+      "8",
+      "7"
+    ],
+    "suits": [
+      "E",
+      "G",
+      "H",
+      "S"
+    ]
+  },
+  "doubling": {
+    "further_levels": false,
+    "klopfen": {
+      "enabled": true,
+      "max": "unlimited",
+      "multiplier": 2
+    },
+    "kontra": {
+      "enabled": true,
+      "who": "opponents_only",
+      "window": "until_first_card"
+    },
+    "multiplier_per_level": 2,
+    "re": {
+      "enabled": true,
+      "requires_kontra": true,
+      "window": "until_own_next_card"
+    }
+  },
+  "games": {
+    "extra": {
+      "farbgeier": false,
+      "farbwenz": false,
+      "schwarz_ansage": false,
+      "sie": false
+    },
+    "farbsolo": {
+      "enabled": true,
+      "suits": [
+        "E",
+        "G",
+        "H",
+        "S"
+      ]
+    },
+    "geier": {
+      "enabled": true
+    },
+    "hochzeit": {
+      "acceptance_order": "seat_order",
+      "enabled": true,
+      "exchange": "hidden_any_card",
+      "offer_requires_trump_count": 1,
+      "on_not_accepted": "ramsch",
+      "scoring_as": "rufspiel"
+    },
+    "ramsch": {
+      "durchmarsch": true,
+      "jungfrau_multiplier": 2,
+      "klopfen_applies": true,
+      "kontra_re": false,
+      "laufende": false,
+      "on_all_pass": true,
+      "payment": "each_loser_pays_each_non_loser",
+      "schieben": false,
+      "tie": "all_lose"
+    },
+    "rufspiel": {
+      "callable_suits": [
+        "E",
+        "G",
+        "S"
+      ],
+      "caller_must_hold_suit": true,
+      "davonlaufen_min_cards": 4,
+      "enabled": true
+    },
+    "tout": {
+      "enabled_for": [
+        "geier",
+        "wenz",
+        "farbsolo"
+      ]
+    },
+    "wenz": {
+      "enabled": true
+    }
+  },
+  "laufende_min": {
+    "farbsolo": 3,
+    "geier": 2,
+    "hochzeit": 3,
+    "rufspiel": 3,
+    "wenz": 2
+  },
+  "priority": {
+    "base": [
+      "hochzeit",
+      "rufspiel",
+      "geier",
+      "wenz",
+      "farbsolo"
+    ],
+    "tie_break": "earlier_seat",
+    "tout_above_all_non_tout": true
+  },
+  "profile": "standard",
+  "settlement": {
+    "rufspiel": "each_loser_pays_each_winner",
+    "solo": "soloist_vs_each_opponent"
+  },
+  "tariffs": {
+    "laufende": 10,
+    "rufspiel": 10,
+    "schneider": 10,
+    "schwarz": 10,
+    "solo": 50,
+    "tout_multiplier": 2
+  },
+  "trump_orders": {
+    "farbsolo": {
+      "suit_order": [
+        "A",
+        "10",
+        "K",
+        "9",
+        "8",
+        "7"
+      ],
+      "trumps": [
+        "E-O",
+        "G-O",
+        "H-O",
+        "S-O",
+        "E-U",
+        "G-U",
+        "H-U",
+        "S-U",
+        "X-A",
+        "X-10",
+        "X-K",
+        "X-9",
+        "X-8",
+        "X-7"
+      ]
+    },
+    "geier": {
+      "suit_order": [
+        "A",
+        "10",
+        "K",
+        "U",
+        "9",
+        "8",
+        "7"
+      ],
+      "trumps": [
+        "E-O",
+        "G-O",
+        "H-O",
+        "S-O"
+      ]
+    },
+    "hochzeit": {
+      "same_as": "rufspiel"
+    },
+    "ramsch": {
+      "same_as": "rufspiel"
+    },
+    "rufspiel": {
+      "suit_order": [
+        "A",
+        "10",
+        "K",
+        "9",
+        "8",
+        "7"
+      ],
+      "trumps": [
+        "E-O",
+        "G-O",
+        "H-O",
+        "S-O",
+        "E-U",
+        "G-U",
+        "H-U",
+        "S-U",
+        "H-A",
+        "H-10",
+        "H-K",
+        "H-9",
+        "H-8",
+        "H-7"
+      ]
+    },
+    "wenz": {
+      "suit_order": [
+        "A",
+        "10",
+        "K",
+        "O",
+        "9",
+        "8",
+        "7"
+      ],
+      "trumps": [
+        "E-U",
+        "G-U",
+        "H-U",
+        "S-U"
+      ]
+    }
+  },
+  "version": 1,
+  "winning": {
+    "player_min_points": 61,
+    "schneider": {
+      "opponents_free_at": 30,
+      "player_free_at": 31
+    }
+  }
+}

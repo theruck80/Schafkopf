@@ -1,0 +1,34 @@
+{
+  "profile_hash": "63a8a128513c92066ea00e74bf22d56237eeb6bf0d5827c29f3255083d70f079",
+  "pyodide_version": "314.0.8",
+  "modules": [
+    "__init__.py",
+    "ai/__init__.py",
+    "ai/base.py",
+    "ai/simple.py",
+    "engine/__init__.py",
+    "engine/bidding.py",
+    "engine/cards.py",
+    "engine/ordering.py",
+    "engine/play.py",
+    "engine/replay.py",
+    "engine/ruleset.py",
+    "engine/scoring.py",
+    "engine/state.py",
+    "engine/view.py",
+    "platform/__init__.py",
+    "platform/offline.py",
+    "platform/runner.py",
+    "platform/serialize.py",
+    "platform/session.py"
+  ],
+  "sha256": {
+    "py/schafkopf_ki.json": "3c6c8039a7427524235922881e0c58e264637eae85538f9ab526fc2704231c76",
+    "py/standard.json": "d55e436a69dba562fe6f9f9d220319690246c8a47ad2e8dd91d625a4cc0bec6a",
+    "pyodide/pyodide.mjs": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70",
+    "pyodide/pyodide.asm.mjs": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972",
+    "pyodide/pyodide.asm.wasm": "e14d49ceca9b4a0e274ea918f3a898de2d3880b6e5573a6cfe1a2267ecc70329",
+    "pyodide/python_stdlib.zip": "2bd3394a145bfbbe5bbc9d9d6ab9136abbb986c6fef6c142b3a2962227aa5c28",
+    "pyodide/pyodide-lock.json": "5dc2fc119108bc148c7457dc86e7675b5c87e1cafd420b9c34c1eaef7b36c010"
+  }
+}
