@@ -5,6 +5,9 @@
     "__init__.py",
     "ai/__init__.py",
     "ai/base.py",
+    "ai/belief.py",
+    "ai/cardsim.py",
+    "ai/ismcts.py",
     "ai/simple.py",
     "engine/__init__.py",
     "engine/bidding.py",
@@ -23,7 +26,7 @@
     "platform/session.py"
   ],
   "sha256": {
-    "py/schafkopf_ki.json": "3c6c8039a7427524235922881e0c58e264637eae85538f9ab526fc2704231c76",
+    "py/schafkopf_ki.json": "74e0cfeac2051ba35a79ef24aa861e838bdab6d271679247be3a764c0b7f7186",
     "py/standard.json": "d55e436a69dba562fe6f9f9d220319690246c8a47ad2e8dd91d625a4cc0bec6a",
     "pyodide/pyodide.mjs": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70",
     "pyodide/pyodide.asm.mjs": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972",
