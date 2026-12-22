@@ -4,9 +4,19 @@
   "modules": [
     "__init__.py",
     "ai/__init__.py",
+    "ai/adaptive/__init__.py",
+    "ai/adaptive/analyse.py",
+    "ai/adaptive/anpassung.py",
+    "ai/adaptive/beobachtung.py",
+    "ai/adaptive/profil.py",
+    "ai/adaptive/testgegner.py",
+    "ai/adaptive/unsicherheit.py",
+    "ai/adaptive/verhalten.py",
+    "ai/ansage.py",
     "ai/base.py",
     "ai/belief.py",
     "ai/cardsim.py",
+    "ai/gegnerprofile.py",
     "ai/ismcts.py",
     "ai/simple.py",
     "engine/__init__.py",
@@ -26,7 +36,7 @@
     "platform/session.py"
   ],
   "sha256": {
-    "py/schafkopf_ki.json": "74e0cfeac2051ba35a79ef24aa861e838bdab6d271679247be3a764c0b7f7186",
+    "py/schafkopf_ki.json": "5f1af99a6e3d31da54102962753c57ce351b084c3007a562826b997dc689ea08",
     "py/standard.json": "d55e436a69dba562fe6f9f9d220319690246c8a47ad2e8dd91d625a4cc0bec6a",
     "pyodide/pyodide.mjs": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70",
     "pyodide/pyodide.asm.mjs": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972",
