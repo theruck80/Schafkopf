@@ -19,6 +19,7 @@
     "ai/gegnerprofile.py",
     "ai/ismcts.py",
     "ai/simple.py",
+    "ai/stichprobe.py",
     "engine/__init__.py",
     "engine/bidding.py",
     "engine/cards.py",
@@ -36,7 +37,7 @@
     "platform/session.py"
   ],
   "sha256": {
-    "py/schafkopf_ki.json": "f1985ca288f3d4f2494460dfab9cbd198e43b70c71bd9b1d5eff93f04dff9c3b",
+    "py/schafkopf_ki.json": "a1523e2a96495b1b2644a30cf6ca8de1a18b21b93d12019b5168df73f88190e0",
     "py/standard.json": "d55e436a69dba562fe6f9f9d220319690246c8a47ad2e8dd91d625a4cc0bec6a",
     "pyodide/pyodide.mjs": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70",
     "pyodide/pyodide.asm.mjs": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972",
