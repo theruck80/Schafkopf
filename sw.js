@@ -1,9 +1,10 @@
 // Service Worker: hält die App-Dateien (inkl. Pyodide-Laufzeit) für den Offline-Betrieb vor.
 // Alle Pfade relativ zum Ort dieser Datei – funktioniert unter "/" (PC-Server) und "/<repo>/" (GitHub Pages).
 // Spielanfragen (/api/) werden nie zwischengespeichert.
-const CACHE = "schafkopf-v4";
+const CACHE = "schafkopf-v5";
 const STATIC = [
   "./", "./index.html", "./manifest.webmanifest", "./icon.svg",
+  "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png",
   "./py/schafkopf_ki.json", "./py/standard.json",
   "./pyodide/pyodide.mjs", "./pyodide/pyodide.asm.mjs", "./pyodide/pyodide.asm.wasm",
   "./pyodide/python_stdlib.zip", "./pyodide/pyodide-lock.json",
